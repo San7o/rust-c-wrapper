@@ -1,0 +1,19 @@
+[package]
+name = "rust-c-bindings"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "libhellors"
+crate-type = ["rlib", "staticlib"]
+
+[[bin]]
+name = "hello"
+path = "src/main.rs"
+
+[dependencies]
+cty = "0.2.2"
+
+[build-dependencies]
+cc = "1.0"
+bindgen = "0.72.1"
